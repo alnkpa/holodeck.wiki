@@ -1,0 +1,11 @@
+# Measurements of Virtual and Physical Objects
+
+width x depth x height x thickness
+* **Table**: 80 x 70 x 75 x 5
+* **Wall**: 80 x 10 x (all the way)
+* **Balcony**: 70 x 10 x 80
+* **Stairs**: 40 x 30 x 10 (per step)
+* **Stomper**: 80 x 10 x (all the way)
+* **Door**: 80 x 10 x 200
+
+* **Turker Stick**: #--10--++----40----++------70-----#
