@@ -7,5 +7,10 @@ width x depth x height x thickness
 * **Stairs**: 40 x 30 x 10 (per step)
 * **Stomper**: 80 x 10 x (all the way)
 * **Door**: 80 x 10 x 200
-
 * **Turker Stick**: #--10--++----40----++------70-----#
+* **Zipline handle**: 70
+* **Table legs**: 70
+* **Chair legs**: 40
+* **Beam**: ?
+* **Switch handle**: 40
+* **Button**: height: 120 
