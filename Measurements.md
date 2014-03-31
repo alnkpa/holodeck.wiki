@@ -13,4 +13,4 @@ width x depth x height x thickness
 * **Chair legs**: 40
 * **Beam**: ?
 * **Switch handle**: 40
-* **Button**: height: 120 
+* **Button stand**: height: 120 
